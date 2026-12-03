@@ -1,10 +1,10 @@
 # Hi, I'm Girva Sheth 👋
 
-### MCA Student | Full-Stack Developer | Flutter Developer
+### MCA Student | Full-Stack Developer | Flutter Developer | Exploring AI & Automation
 
-I'm a postgraduate Computer Applications student at GLS University with practical experience in mobile application development, backend development, API integration, and AI-powered applications.
+I'm a postgraduate Computer Applications student at GLS University with practical experience in mobile application development, backend development, API integration and AI-powered applications.
 
-I enjoy building practical software solutions, exploring new technologies, and solving real-world development problems.
+I enjoy building practical software solutions, exploring new technologies and solving real-world development problems.
 
 ## 💻 Technical Skills
 
@@ -13,63 +13,92 @@ I enjoy building practical software solutions, exploring new technologies, and s
 - **Mobile Development:** Flutter
 - **Backend:** Python Flask, FastAPI, REST APIs
 - **Databases:** Firebase, MongoDB, Hive
-- **AI & ML:** EasyOCR, Hugging Face Transformers
-- **Tools & Technologies:** Git, GitHub, UiPath, VS Code
+- **AI & Machine Learning:** EasyOCR, Hugging Face Transformers, YOLOv8
+- **Automation:** UiPath
+- **Tools:** Git, GitHub, VS Code
 
 ## 🚀 Featured Projects
 
-### 1. GPS Photo V2
-Contributed to a Flutter-based GPS camera application during my internship at AppAspect.
+### 1. MindLens – AI-Powered Application
 
-- Camera functionality and photo geotagging
-- Maps and weather API integration
-- EXIF metadata preservation
-- Application debugging and feature enhancements
+**Project Type:** Collaborative Team Project
 
-**Technologies:** Flutter, Dart, Firebase, Hive, Google Maps API
+Contributed to an AI-powered application involving image processing, OCR and text recognition.
 
-### 2. Travio
-Contributed to a collaborative travel planning application.
+**Key Contributions:**
+- Worked with Python and FastAPI backend development.
+- Worked with EasyOCR for text recognition.
+- Explored Hugging Face Transformers integration.
+- Contributed to application setup, integration and testing.
 
-- Backend development using Python Flask
-- MongoDB database integration
-- UiPath automation integration
-- API communication and itinerary generation
+**Tech Stack:** Python, FastAPI, React.js, EasyOCR, Transformers.
 
-**Technologies:** Python, Flask, MongoDB, UiPath
+**Repository:** Private Team Repository
 
-### 3. MindLens
-Contributed to a collaborative AI-powered application.
+---
 
-- Worked with React and FastAPI
-- Image processing and OCR functionality
-- EasyOCR and Transformers integration
+### 2. CleanCity – Crowdsourced Garbage Detection
 
-**Technologies:** Python, React, FastAPI, EasyOCR, Transformers
+**Project Type:** Collaborative MCA Capstone Project – GLS University
 
-### 4. CleanCity – Crowdsourced Garbage Detection
-
-Collaborative MCA capstone project developed at GLS University with Harshit Raval.
-
-An AI-powered platform designed to help citizens report garbage locations and support municipal authorities in managing waste collection and resolution.
+An AI-powered waste management platform designed to help citizens report garbage locations and support municipal authorities in waste collection and resolution.
 
 **Key Features:**
 - YOLOv8-based garbage detection.
 - GPS-based citizen reporting.
-- OTP authentication.
-- Admin dashboard for report quality control.
-- Worker workflow for garbage cleanup and resolution.
-- MongoDB-based data management.
+- OTP-based authentication.
+- Admin dashboard and report management.
+- Municipal worker resolution workflow.
 
-**Technologies:** React.js, Node.js, Python, YOLOv8, MongoDB.
+**Tech Stack:** React.js, Node.js, Python, YOLOv8, MongoDB.
 
-## 💼 Experience
+**Repository:** Collaborative Project – Repository Not Yet Published
+
+---
+
+### 3. Travio – Travel Planning Application
+
+**Project Type:** Collaborative Team Project
+
+Contributed to a travel planning application with backend functionality and itinerary automation.
+
+**Key Contributions:**
+- Backend development using Python Flask.
+- MongoDB database integration.
+- UiPath RPA workflow integration.
+- API communication and itinerary generation.
+
+**Tech Stack:** Python, Flask, MongoDB, UiPath, REST APIs.
+
+**Repository:** Private Team Repository
+
+---
+
+### 4. GPS Photo V2 – GPS Camera Application
+
+**Project Type:** Professional Internship Project – AppAspect
+
+Contributed to the development and enhancement of a GPS-enabled camera application.
+
+**Key Contributions:**
+- Flutter mobile application feature development.
+- Camera and photo geotagging functionality.
+- Google Maps and weather API integration.
+- EXIF metadata preservation.
+- Debugging and application improvements.
+
+**Tech Stack:** Flutter, Dart, Firebase, Hive, Google Maps API.
+
+**Repository:** Private Company Repository
+
+## 💼 Professional Experience
 
 **Flutter Developer Intern – AppAspect**
 
 - Worked on Flutter mobile application development.
 - Contributed to application features and API integrations.
-- Worked on debugging, testing, and feature improvements.
+- Worked on geolocation and photo metadata functionality.
+- Performed debugging, testing and feature enhancements.
 
 ## 🎓 Education
 
@@ -83,4 +112,3 @@ GLS University | 2025–2027
 
 ---
 
-*Always learning. Always building.*
